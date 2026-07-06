@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated wallpapers
+streamdeck_wallpaper.png
+screensaver.png
+*.out.png
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
